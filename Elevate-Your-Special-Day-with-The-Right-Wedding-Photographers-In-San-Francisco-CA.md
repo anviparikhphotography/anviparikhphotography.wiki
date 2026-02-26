@@ -58,7 +58,7 @@ A refined wedding photographer focuses on clean color grading, natural skin tone
 
 For couples hosting ceremonies at San Francisco City Hall or luxury venues throughout the Bay Area, this approach ensures that images will retain their elegance decades from now.
 
-Experience The Difference at [**Anvi Parikh Photography**](https://anviparikhphotography.com/)
+**Experience The Difference at [**Anvi Parikh Photography**](https://anviparikhphotography.com/)**
 
 When searching for premium Wedding Photographers in San Francisco CA, couples often prioritize consistency, professionalism, and emotional intelligence. The portfolio showcased at anviparikhphotography.com reflects a commitment to those standards.
 

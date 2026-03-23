@@ -24,7 +24,7 @@ One of the things about Filoli is that it has many beautiful places to take pict
 
 A luxury wedding is not about a pretty place. It is also about making sure your guests have a great time. Filoli is a choice because it has a lot of space and feels exclusive and peaceful. Your guests can walk around the gardens, have drinks on the terrace and eat under the stars, which makes the party feel fancy and fun.
 
-If you want a [_**Filoli Garden Wedding Venue**_](https://anviparikhphotography.com/) with a classic feel, you should consider Filoli. You can talk to a wedding planner or the people who work at Filoli to start planning your wedding and make sure you get the date you want.
+If you want a [_**Filoli Garden Wedding Venue**_](https://www.google.co.in/search?q=Anvi+Parikh+Photography&ludocid=6762281244528767195&lpsid=CIHM0ogKENGVtcmJlYOrGA&source=sh/x/loc/post/m1/1&lsig=AB86z5UkLoOLLaOVCTu-p00kaQSV&shndl=-1&kgs=3d99bb1139f62883&shem=shrtsdl&utm_source=shrtsdl,sh/x/loc/post/m1/1) with a classic feel, you should consider Filoli. You can talk to a wedding planner or the people who work at Filoli to start planning your wedding and make sure you get the date you want.
 
 
 
